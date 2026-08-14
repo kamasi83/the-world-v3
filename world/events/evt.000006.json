@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/event.schema.json",
+  "id": "evt.000006",
+  "world_day": 3,
+  "real_date": "2026-08-14",
+  "campaign": null,
+  "session": null,
+  "blast_radius": "local",
+  "status": "canon",
+  "provenance": "model_driven",
+  "driver": null,
+  "entities": [
+    "person.sib",
+    "person.calder-vane",
+    "person.brother-tallow"
+  ],
+  "region": "Riverford",
+  "summary": "Sib carried plates past a low conversation between Calder Vane and Brother Tallow in the snug.",
+  "detail": "They stopped when she came in and resumed when she left, which told her more than the words would have. Calder committed to nothing and agreed to nothing; he listened, and said he would think on it."
+}

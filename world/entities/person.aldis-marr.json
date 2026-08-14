@@ -1,0 +1,64 @@
+{
+  "$schema": "../../schemas/entity.schema.json",
+  "id": "person.aldis-marr",
+  "name": "Aldis Marr",
+  "kind": "person",
+  "significance": "notable",
+  "agency": {
+    "level": "autonomous",
+    "driver": null,
+    "autonomous_tier_ceiling": "regional",
+    "standing_orders": null
+  },
+  "stakes": {
+    "can_die": true,
+    "can_be_permanently_harmed": true,
+    "can_make_binding_commitments": true,
+    "can_expend_irreplaceable_resources": true,
+    "can_learn_plot_secrets": true
+  },
+  "state": {
+    "location": "Riverford",
+    "condition": "well",
+    "holdings": [
+      "Reeve's warrant",
+      "Crown tally-sticks"
+    ],
+    "relationships": [
+      {
+        "entity": "person.wynn-ashcroft",
+        "standing": "suspicious",
+        "note": "Counts the traffic against her book and has not said so."
+      },
+      {
+        "entity": "person.hesta-bray",
+        "standing": "cool",
+        "note": "Measures her tithe himself."
+      }
+    ]
+  },
+  "behavior": {
+    "traits": [
+      "competent",
+      "unpopular and untroubled by it",
+      "acts only when the paperwork is sound"
+    ],
+    "voice": "Formal, patient, entirely without warmth. Never threatens, because he does not need to.",
+    "episodes": [
+      {
+        "event": "evt.000007",
+        "provenance": "model_driven",
+        "driver": null,
+        "summary": "Counted the ford receipts against the traffic, found them light, and wrote nothing down."
+      },
+      {
+        "event": "evt.000013",
+        "provenance": "model_driven",
+        "driver": null,
+        "summary": "Posted a crown notice moving the toll count to the reeve from midsummer."
+      }
+    ]
+  },
+  "first_seen_world_day": 1,
+  "last_touched_real": "2026-08-14"
+}

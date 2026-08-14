@@ -1,0 +1,63 @@
+{
+  "$schema": "../../schemas/entity.schema.json",
+  "id": "person.wynn-ashcroft",
+  "name": "Wynn Ashcroft",
+  "kind": "person",
+  "significance": "minor",
+  "agency": {
+    "level": "autonomous",
+    "driver": null,
+    "autonomous_tier_ceiling": "local",
+    "standing_orders": null
+  },
+  "stakes": {
+    "can_die": true,
+    "can_be_permanently_harmed": true,
+    "can_make_binding_commitments": true,
+    "can_expend_irreplaceable_resources": true,
+    "can_learn_plot_secrets": true
+  },
+  "state": {
+    "location": "Riverford",
+    "condition": "well",
+    "holdings": [
+      "Ferry and toll-book at the ford"
+    ],
+    "relationships": [
+      {
+        "entity": "person.aldis-marr",
+        "standing": "wary",
+        "note": "He has started counting traffic against her book."
+      },
+      {
+        "entity": "person.odo-fenn",
+        "standing": "hostile",
+        "note": "He said it out loud. That is the part that matters."
+      }
+    ]
+  },
+  "behavior": {
+    "traits": [
+      "keeps two sets of figures",
+      "friendly to strangers, careful with neighbours",
+      "never raises her voice"
+    ],
+    "voice": "Pleasant and slightly too quick to agree.",
+    "episodes": [
+      {
+        "event": "evt.000004",
+        "provenance": "model_driven",
+        "driver": null,
+        "summary": "Raised the toll a half-penny and entered the old figure in the book."
+      },
+      {
+        "event": "evt.000010",
+        "provenance": "model_driven",
+        "driver": null,
+        "summary": "Said nothing at all while being accused, which the room noticed."
+      }
+    ]
+  },
+  "first_seen_world_day": 1,
+  "last_touched_real": "2026-08-14"
+}

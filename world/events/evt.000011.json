@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/event.schema.json",
+  "id": "evt.000011",
+  "world_day": 6,
+  "real_date": "2026-08-14",
+  "campaign": null,
+  "session": null,
+  "blast_radius": "local",
+  "status": "canon",
+  "provenance": "model_driven",
+  "driver": null,
+  "entities": [
+    "person.hesta-bray",
+    "person.calder-vane",
+    "person.sib"
+  ],
+  "region": "Riverford",
+  "summary": "Hesta Bray sent a sealed note to Calder Vane and gave it to Sib to carry.",
+  "detail": "Sib broke the seal on the mill road, read it, and resealed it with candle-wax warmed between her fingers. Calder took delivery and did not answer it the same day. Neither of them knows what she did; she has never done anything like it before."
+}

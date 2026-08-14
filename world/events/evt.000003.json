@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/event.schema.json",
+  "id": "evt.000003",
+  "world_day": 2,
+  "real_date": "2026-08-14",
+  "campaign": null,
+  "session": null,
+  "blast_radius": "local",
+  "status": "canon",
+  "provenance": "model_driven",
+  "driver": null,
+  "entities": [
+    "person.maerin-tolworth",
+    "person.odo-fenn"
+  ],
+  "region": "Riverford",
+  "summary": "Odo Fenn's slate at The Ninth Candle passed a year unpaid.",
+  "detail": "Maerin marked the date in the margin and served him as usual. She has never once asked him for it, and the not-asking has become a thing between them that neither can now raise."
+}

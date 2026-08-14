@@ -18,7 +18,10 @@
       "description": "When the humans played. Diverges from world_day constantly and that is expected."
     },
 
-    "campaign": { "type": "string" },
+    "campaign": {
+      "type": ["string", "null"],
+      "description": "null means no session produced this — it is a world tick, written by autonomous entities acting between sessions."
+    },
     "session": { "type": ["string", "null"] },
 
     "blast_radius": {

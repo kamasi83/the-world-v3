@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/event.schema.json",
+  "id": "evt.000008",
+  "world_day": 4,
+  "real_date": "2026-08-14",
+  "campaign": null,
+  "session": null,
+  "blast_radius": "local",
+  "status": "canon",
+  "provenance": "model_driven",
+  "driver": null,
+  "entities": [
+    "person.grey-ivo",
+    "person.maerin-tolworth"
+  ],
+  "region": "Riverford",
+  "summary": "Grey Ivo mended the inn's broken shutter before dawn, unasked and unpaid.",
+  "detail": "Maerin found it done and did not thank him, having learned that he leaves the room when thanked. She has stopped asking where he learned to work like that."
+}

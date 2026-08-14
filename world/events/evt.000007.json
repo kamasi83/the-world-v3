@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/event.schema.json",
+  "id": "evt.000007",
+  "world_day": 4,
+  "real_date": "2026-08-14",
+  "campaign": null,
+  "session": null,
+  "blast_radius": "local",
+  "status": "canon",
+  "provenance": "model_driven",
+  "driver": null,
+  "entities": [
+    "person.aldis-marr",
+    "person.wynn-ashcroft",
+    "place.the-ford"
+  ],
+  "region": "Riverford",
+  "summary": "Aldis Marr counted the ford traffic against Wynn's toll-book and found the receipts light.",
+  "detail": "He wrote nothing down. Aldis does not act until the paperwork is sound, and a reeve who accuses a toll-keeper early is a reeve who accuses her once."
+}

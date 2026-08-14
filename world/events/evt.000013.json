@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/event.schema.json",
+  "id": "evt.000013",
+  "world_day": 6,
+  "real_date": "2026-08-14",
+  "campaign": null,
+  "session": null,
+  "blast_radius": "regional",
+  "status": "canon",
+  "provenance": "model_driven",
+  "driver": null,
+  "entities": [
+    "person.aldis-marr",
+    "person.wynn-ashcroft",
+    "place.the-ford"
+  ],
+  "region": "Riverford",
+  "summary": "Aldis Marr posted a crown notice at the ford: tolls to be counted by the reeve from midsummer.",
+  "detail": "The notice names no one and accuses no one. Everyone who reads it understands exactly who it is about, which is how Aldis prefers to do things.",
+  "rumor": {
+    "of_event": null,
+    "accuracy": "true",
+    "known_in": [
+      "Riverford",
+      "Southroad"
+    ]
+  }
+}

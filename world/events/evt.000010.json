@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/event.schema.json",
+  "id": "evt.000010",
+  "world_day": 5,
+  "real_date": "2026-08-14",
+  "campaign": null,
+  "session": null,
+  "blast_radius": "local",
+  "status": "canon",
+  "provenance": "model_driven",
+  "driver": null,
+  "entities": [
+    "person.odo-fenn",
+    "person.wynn-ashcroft",
+    "person.maerin-tolworth"
+  ],
+  "region": "Riverford",
+  "summary": "Odo Fenn, drunk, accused Wynn Ashcroft of skimming the toll in front of a full taproom.",
+  "detail": "Wynn said nothing at all, which the room noticed more than it would have noticed a denial. Maerin changed the subject and refilled two cups that did not need refilling.",
+  "rumor": {
+    "of_event": "evt.000004",
+    "accuracy": "true",
+    "known_in": [
+      "Riverford"
+    ]
+  }
+}

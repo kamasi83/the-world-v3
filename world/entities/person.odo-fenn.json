@@ -1,0 +1,58 @@
+{
+  "$schema": "../../schemas/entity.schema.json",
+  "id": "person.odo-fenn",
+  "name": "Odo Fenn",
+  "kind": "person",
+  "significance": "minor",
+  "agency": {
+    "level": "autonomous",
+    "driver": null,
+    "autonomous_tier_ceiling": "local",
+    "standing_orders": null
+  },
+  "stakes": {
+    "can_die": true,
+    "can_be_permanently_harmed": true,
+    "can_make_binding_commitments": true,
+    "can_expend_irreplaceable_resources": true,
+    "can_learn_plot_secrets": true
+  },
+  "state": {
+    "location": "Riverford",
+    "condition": "hungover",
+    "holdings": [
+      "Forge and cold-shop",
+      "A year's unpaid slate at the inn"
+    ],
+    "relationships": [
+      {
+        "entity": "person.maerin-tolworth",
+        "standing": "debtor",
+        "note": "A year on the slate. He knows she has not asked."
+      },
+      {
+        "entity": "person.wynn-ashcroft",
+        "standing": "hostile",
+        "note": "Says publicly what others say quietly."
+      }
+    ]
+  },
+  "behavior": {
+    "traits": [
+      "says the true thing at the wrong time",
+      "competent when sober",
+      "cannot hold a grudge and cannot let one go"
+    ],
+    "voice": "Loud, plain, and more accurate than anyone wants him to be.",
+    "episodes": [
+      {
+        "event": "evt.000010",
+        "provenance": "model_driven",
+        "driver": null,
+        "summary": "Accused Wynn of skimming the toll in front of a full taproom, drunk."
+      }
+    ]
+  },
+  "first_seen_world_day": 1,
+  "last_touched_real": "2026-08-14"
+}

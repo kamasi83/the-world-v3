@@ -1,0 +1,64 @@
+{
+  "$schema": "../../schemas/entity.schema.json",
+  "id": "person.hesta-bray",
+  "name": "Hesta Bray",
+  "kind": "person",
+  "significance": "minor",
+  "agency": {
+    "level": "autonomous",
+    "driver": null,
+    "autonomous_tier_ceiling": "local",
+    "standing_orders": null
+  },
+  "stakes": {
+    "can_die": true,
+    "can_be_permanently_harmed": true,
+    "can_make_binding_commitments": true,
+    "can_expend_irreplaceable_resources": true,
+    "can_learn_plot_secrets": true
+  },
+  "state": {
+    "location": "Riverford",
+    "condition": "well",
+    "holdings": [
+      "Riverford mill",
+      "Two seasons of stored grain"
+    ],
+    "relationships": [
+      {
+        "entity": "person.calder-vane",
+        "standing": "correspondent",
+        "note": "Writes to him when the grain runs short. Has not said why she needs to."
+      },
+      {
+        "entity": "person.aldis-marr",
+        "standing": "cool",
+        "note": "He measures her tithe himself. She resents the implication."
+      }
+    ]
+  },
+  "behavior": {
+    "traits": [
+      "counts before she speaks",
+      "holds grudges quietly",
+      "generous in good years and not otherwise"
+    ],
+    "voice": "Blunt, economical. Uses fewer words when angry, not more.",
+    "episodes": [
+      {
+        "event": "evt.000005",
+        "provenance": "model_driven",
+        "driver": null,
+        "summary": "Refused credit to two households with the grain short after a wet season."
+      },
+      {
+        "event": "evt.000011",
+        "provenance": "model_driven",
+        "driver": null,
+        "summary": "Sent a sealed note to Calder Vane rather than walking it herself."
+      }
+    ]
+  },
+  "first_seen_world_day": 1,
+  "last_touched_real": "2026-08-14"
+}

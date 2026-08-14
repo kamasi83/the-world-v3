@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/event.schema.json",
+  "id": "evt.000012",
+  "world_day": 6,
+  "real_date": "2026-08-14",
+  "campaign": null,
+  "session": null,
+  "blast_radius": "local",
+  "status": "canon",
+  "provenance": "model_driven",
+  "driver": null,
+  "entities": [
+    "person.maerin-tolworth"
+  ],
+  "region": "Riverford",
+  "summary": "Maerin Tolworth turned a traveller away for the first time in eleven years.",
+  "detail": "The room was free. She gave no reason and the traveller did not press for one, going on to the ford in the dark rather than argue."
+}

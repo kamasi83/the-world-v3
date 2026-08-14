@@ -1,0 +1,63 @@
+{
+  "$schema": "../../schemas/entity.schema.json",
+  "id": "person.brother-tallow",
+  "name": "Brother Tallow",
+  "kind": "person",
+  "significance": "minor",
+  "agency": {
+    "level": "autonomous",
+    "driver": null,
+    "autonomous_tier_ceiling": "local",
+    "standing_orders": null
+  },
+  "stakes": {
+    "can_die": true,
+    "can_be_permanently_harmed": true,
+    "can_make_binding_commitments": true,
+    "can_expend_irreplaceable_resources": true,
+    "can_learn_plot_secrets": true
+  },
+  "state": {
+    "location": "Riverford",
+    "condition": "well",
+    "holdings": [
+      "Parish register of Riverford"
+    ],
+    "relationships": [
+      {
+        "entity": "person.calder-vane",
+        "standing": "old acquaintance",
+        "note": "They talk low and not often."
+      },
+      {
+        "entity": "person.sib",
+        "standing": "kind to",
+        "note": "Teaches her letters on no schedule and for no stated reason."
+      }
+    ]
+  },
+  "behavior": {
+    "traits": [
+      "writes everything down",
+      "kind in a way that obliges people",
+      "never explains an entry"
+    ],
+    "voice": "Gentle, circuitous, and impossible to pin to a statement.",
+    "episodes": [
+      {
+        "event": "evt.000006",
+        "provenance": "model_driven",
+        "driver": null,
+        "summary": "Spoke with Calder Vane in the snug, low, and stopped when the plates came."
+      },
+      {
+        "event": "evt.000009",
+        "provenance": "model_driven",
+        "driver": null,
+        "summary": "Entered a death in the register that nobody in Riverford remembers."
+      }
+    ]
+  },
+  "first_seen_world_day": 1,
+  "last_touched_real": "2026-08-14"
+}

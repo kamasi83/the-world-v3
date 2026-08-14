@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/entity.schema.json",
+  "id": "place.riverford",
+  "name": "Riverford",
+  "kind": "place",
+  "significance": "minor",
+  "agency": {
+    "level": "dormant",
+    "driver": null,
+    "autonomous_tier_ceiling": "local",
+    "standing_orders": null
+  },
+  "stakes": {
+    "can_die": false,
+    "can_be_permanently_harmed": true,
+    "can_make_binding_commitments": false,
+    "can_expend_irreplaceable_resources": false,
+    "can_learn_plot_secrets": false
+  },
+  "state": {
+    "location": "Riverford",
+    "condition": "A ford town of some two hundred souls on the south road. Mill, forge, inn, ferry, church.",
+    "holdings": [],
+    "relationships": []
+  },
+  "behavior": {
+    "traits": [],
+    "voice": "",
+    "episodes": []
+  },
+  "first_seen_world_day": 1,
+  "last_touched_real": "2026-08-14"
+}

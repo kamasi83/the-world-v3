@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/event.schema.json",
+  "id": "evt.000009",
+  "world_day": 5,
+  "real_date": "2026-08-14",
+  "campaign": null,
+  "session": null,
+  "blast_radius": "local",
+  "status": "canon",
+  "provenance": "model_driven",
+  "driver": null,
+  "entities": [
+    "person.brother-tallow"
+  ],
+  "region": "Riverford",
+  "summary": "Brother Tallow entered a death in the parish register that nobody in Riverford remembers.",
+  "detail": "The hand is his and the date is eleven years old. The register is the only record the crown accepts, and Tallow has never been asked to justify an entry in it."
+}

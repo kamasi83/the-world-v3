@@ -1,24 +1,19 @@
 {
   "$schema": "../../schemas/event.schema.json",
-  "_example": true,
-  "_demonstrates": "A player-driven event. Provenance is what keeps this episode weighted above model-generated ones when inferring how Calder acts.",
-
   "id": "evt.000002",
   "world_day": 1,
   "real_date": "2026-08-14",
-
-  "campaign": "camp.riverford-example",
+  "campaign": "camp.riverford",
   "session": "s1",
-
   "blast_radius": "local",
   "status": "canon",
-
   "provenance": "player_driven",
   "driver": "Karl",
-
-  "entities": ["person.calder-vane", "person.maerin-tolworth"],
+  "entities": [
+    "person.calder-vane",
+    "person.maerin-tolworth"
+  ],
   "region": "Riverford",
-
   "summary": "Calder Vane declined to call in the debt on The Ninth Candle.",
   "detail": "Pressed on it by two of the Riverford lendings' other holders, Calder gave no reason and changed the subject to the state of the south road."
 }

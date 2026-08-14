@@ -1,0 +1,77 @@
+{
+  "$schema": "../../schemas/entity.schema.json",
+  "id": "person.sib",
+  "name": "Sib",
+  "kind": "person",
+  "significance": "notable",
+  "significance_history": [
+    {
+      "from": "minor",
+      "to": "notable",
+      "event": "evt.000011",
+      "world_day": 6,
+      "reason": "Read a sealed note she was trusted to carry. The first thing she has done that the village would punish her for, and nobody knows she did it."
+    }
+  ],
+  "agency": {
+    "level": "autonomous",
+    "driver": null,
+    "autonomous_tier_ceiling": "local",
+    "standing_orders": null
+  },
+  "stakes": {
+    "can_die": true,
+    "can_be_permanently_harmed": true,
+    "can_make_binding_commitments": true,
+    "can_expend_irreplaceable_resources": true,
+    "can_learn_plot_secrets": true
+  },
+  "state": {
+    "location": "Riverford",
+    "condition": "well",
+    "holdings": [
+      "A borrowed hornbook"
+    ],
+    "relationships": [
+      {
+        "entity": "person.maerin-tolworth",
+        "standing": "employed by",
+        "note": "Paid in board and copper."
+      },
+      {
+        "entity": "person.brother-tallow",
+        "standing": "taught by",
+        "note": "Letters, on no schedule and for no stated reason."
+      },
+      {
+        "entity": "person.hesta-bray",
+        "standing": "runs errands for",
+        "note": "Carries what the mill sends and is not looked at twice."
+      }
+    ]
+  },
+  "behavior": {
+    "traits": [
+      "invisible to everyone above her",
+      "remembers verbatim",
+      "has not yet decided what she is"
+    ],
+    "voice": "Says little. What she does say is exactly as much as is safe.",
+    "episodes": [
+      {
+        "event": "evt.000006",
+        "provenance": "model_driven",
+        "driver": null,
+        "summary": "Carried plates past a conversation not meant for her and did not slow down."
+      },
+      {
+        "event": "evt.000011",
+        "provenance": "model_driven",
+        "driver": null,
+        "summary": "Read the mill's sealed note to Calder Vane before delivering it."
+      }
+    ]
+  },
+  "first_seen_world_day": 1,
+  "last_touched_real": "2026-08-14"
+}

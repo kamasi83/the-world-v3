@@ -1,8 +1,5 @@
 {
   "$schema": "../../schemas/entity.schema.json",
-  "_example": true,
-  "_demonstrates": "An entity reserved for an absent player. Note the stakes clauses set to false and the standing orders — this is what a player leaves behind on release.",
-
   "id": "person.calder-vane",
   "name": "Calder Vane",
   "kind": "person",
@@ -16,14 +13,12 @@
       "reason": "An ordinary lender refusing an ordinary debt, in front of witnesses who mattered. Nobody planned for this to be the moment."
     }
   ],
-
   "agency": {
     "level": "reserved",
     "driver": null,
     "autonomous_tier_ceiling": "local",
     "standing_orders": "Stay in Riverford and keep the ledger current. Do not call in the inn's debt, whatever the season brings. If the road south opens before I return, wait anyway."
   },
-
   "stakes": {
     "can_die": false,
     "can_be_permanently_harmed": false,
@@ -31,18 +26,37 @@
     "can_expend_irreplaceable_resources": false,
     "can_learn_plot_secrets": false
   },
-
   "state": {
     "location": "Riverford",
     "condition": "well",
-    "holdings": ["Ledger of the Riverford lendings", "Deed paper on The Ninth Candle"],
+    "holdings": [
+      "Ledger of the Riverford lendings",
+      "Deed paper on The Ninth Candle"
+    ],
     "relationships": [
-      { "entity": "person.maerin-tolworth", "standing": "debtor", "note": "Owes on the inn. Calder has not pressed." }
+      {
+        "entity": "person.maerin-tolworth",
+        "standing": "debtor",
+        "note": "Owes on the inn. Calder has not pressed."
+      },
+      {
+        "entity": "person.brother-tallow",
+        "standing": "old acquaintance",
+        "note": "They talk low and not often."
+      },
+      {
+        "entity": "person.hesta-bray",
+        "standing": "correspondent",
+        "note": "She writes to him when the grain runs short."
+      }
     ]
   },
-
   "behavior": {
-    "traits": ["patient", "keeps written records of conversations", "dislikes being thanked"],
+    "traits": [
+      "patient",
+      "keeps written records of conversations",
+      "dislikes being thanked"
+    ],
     "voice": "Precise, unhurried, slightly formal. Says less than he knows.",
     "episodes": [
       {
@@ -50,10 +64,21 @@
         "provenance": "player_driven",
         "driver": "Karl",
         "summary": "Declined to call in the inn's debt when pressed to, and did not explain why."
+      },
+      {
+        "event": "evt.000006",
+        "provenance": "model_driven",
+        "driver": null,
+        "summary": "Spoke with Brother Tallow in the snug, quietly, and committed to nothing."
+      },
+      {
+        "event": "evt.000011",
+        "provenance": "model_driven",
+        "driver": null,
+        "summary": "Received a sealed note from the mill and did not answer it the same day."
       }
     ]
   },
-
   "first_seen_world_day": 1,
   "last_touched_real": "2026-08-14"
 }

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/campaign.schema.json",
+  "id": "camp.riverford",
+  "name": "Riverford",
+  "host": "Karl",
+  "participants": [
+    "Karl"
+  ],
+  "session_type": "local",
+  "clock": {
+    "world_day": 1,
+    "region": "Riverford",
+    "sealed": false
+  },
+  "authority_state": "reactive",
+  "roster": [
+    {
+      "entity": "person.calder-vane",
+      "player": "Karl",
+      "present": false
+    }
+  ],
+  "sessions": [
+    {
+      "id": "s1",
+      "real_date": "2026-08-14",
+      "world_days": [
+        1
+      ],
+      "present": [
+        "Karl"
+      ],
+      "events": [
+        "evt.000001",
+        "evt.000002"
+      ],
+      "debrief": "Founding session: established Riverford, The Ninth Candle, and the debt between Maerin and Calder. Calder released to `reserved` with standing orders."
+    }
+  ],
+  "provisional_path": null,
+  "last_reconciled_real": null
+}

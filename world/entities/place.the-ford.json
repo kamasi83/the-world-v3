@@ -1,0 +1,39 @@
+{
+  "$schema": "../../schemas/entity.schema.json",
+  "id": "place.the-ford",
+  "name": "The Ford",
+  "kind": "place",
+  "significance": "minor",
+  "agency": {
+    "level": "dormant",
+    "driver": null,
+    "autonomous_tier_ceiling": "local",
+    "standing_orders": null
+  },
+  "stakes": {
+    "can_die": false,
+    "can_be_permanently_harmed": true,
+    "can_make_binding_commitments": false,
+    "can_expend_irreplaceable_resources": false,
+    "can_learn_plot_secrets": false
+  },
+  "state": {
+    "location": "Riverford",
+    "condition": "The crossing itself, and the tollhouse beside it. Everything that comes north comes through here.",
+    "holdings": [],
+    "relationships": [
+      {
+        "entity": "person.wynn-ashcroft",
+        "standing": "kept by",
+        "note": "She holds the ferry and the toll-book."
+      }
+    ]
+  },
+  "behavior": {
+    "traits": [],
+    "voice": "",
+    "episodes": []
+  },
+  "first_seen_world_day": 1,
+  "last_touched_real": "2026-08-14"
+}
