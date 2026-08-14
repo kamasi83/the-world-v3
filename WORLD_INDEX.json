@@ -1,0 +1,67 @@
+{
+  "schema_version": "3.0.0",
+  "$schema": "./schemas/world_index.schema.json",
+
+  "_note": "Boot manifest. Holds only state that cannot be derived from other files. Everything else is a pointer. If this file disagrees with the file it points at, the pointed-at file wins.",
+
+  "world": {
+    "name": "The World",
+    "created_real": "2026-08-14",
+    "calendar": {
+      "_note": "world_day is an integer and is the canonical ordering key for all events. display_format is cosmetic and may be redefined without touching event data.",
+      "epoch_label": "Reckoning",
+      "display_format": "Day {world_day} of the {epoch_label}"
+    }
+  },
+
+  "clock": {
+    "frontier_world_day": 2,
+    "_note": "The leading edge of determined world time. Events at or beyond this day are contested space and require authority."
+  },
+
+  "authority": {
+    "holder": null,
+    "held_since_real": null,
+    "campaign": null,
+    "_note": "null = world is unlocked, no frontier writes permitted by anyone. Checkout sets holder to a human name, never a model. Release is explicit.",
+    "history": []
+  },
+
+  "boot": {
+    "read_order": [
+      "WORLD_INDEX.json",
+      "docs/SESSION_TYPES.md",
+      "docs/PROTOCOLS.md",
+      "campaigns/<active-campaign>/campaign.json",
+      "world slice named by the campaign roster and region"
+    ],
+    "never_load_in_full": ["world/entities", "world/events"]
+  },
+
+  "registries": {
+    "entities": "world/entities/",
+    "events": "world/events/",
+    "campaigns": "campaigns/",
+    "schemas": "schemas/"
+  },
+
+  "campaigns": [
+    {
+      "id": "camp.riverford-example",
+      "path": "campaigns/camp.riverford-example/campaign.json",
+      "status": "example",
+      "_example": true
+    }
+  ],
+
+  "counters": {
+    "_note": "Monotonic. Increment on write; never reuse.",
+    "next_event_seq": 3
+  },
+
+  "integrity": {
+    "last_reconciliation_real": null,
+    "open_disputes": [],
+    "unreconciled_provisional": []
+  }
+}

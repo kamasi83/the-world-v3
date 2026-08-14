@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "world_index.schema.json",
+  "title": "World Index",
+  "description": "The boot manifest. Deliberately thin: it carries only global state that cannot be derived from another file (the lock, the frontier, counters) plus pointers. Duplicating world facts here would invert the anti-hallucination guarantee — a stale index is a confident source of wrong facts.",
+  "type": "object",
+  "required": ["schema_version", "world", "clock", "authority", "boot", "registries"],
+  "properties": {
+    "schema_version": { "type": "string" },
+
+    "world": {
+      "type": "object",
+      "required": ["name"],
+      "properties": {
+        "name": { "type": "string" },
+        "created_real": { "type": "string" },
+        "calendar": { "type": "object" }
+      }
+    },
+
+    "clock": {
+      "type": "object",
+      "required": ["frontier_world_day"],
+      "properties": {
+        "frontier_world_day": {
+          "type": "integer",
+          "description": "The leading edge of determined time. Writes at or beyond this day are contested and require authority."
+        }
+      }
+    },
+
+    "authority": {
+      "type": "object",
+      "required": ["holder"],
+      "properties": {
+        "holder": {
+          "type": ["string", "null"],
+          "description": "A human name, never a model. null means unlocked and no frontier writes are permitted by anyone."
+        },
+        "held_since_real": { "type": ["string", "null"] },
+        "campaign": { "type": ["string", "null"] },
+        "history": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "holder": { "type": "string" },
+              "campaign": { "type": "string" },
+              "from_real": { "type": "string" },
+              "to_real": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+
+    "boot": { "type": "object" },
+    "registries": { "type": "object" },
+    "campaigns": { "type": "array" },
+    "counters": { "type": "object" },
+
+    "integrity": {
+      "type": "object",
+      "description": "Standing debt the world owes itself. A session that resolves an item here should clear it.",
+      "properties": {
+        "last_reconciliation_real": { "type": ["string", "null"] },
+        "open_disputes": { "type": "array", "items": { "type": "string" } },
+        "unreconciled_provisional": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}

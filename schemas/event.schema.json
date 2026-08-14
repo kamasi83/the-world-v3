@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "event.schema.json",
+  "title": "Event",
+  "description": "An append-only record of something that happened. Canon events are NEVER edited in place — corrections are new events that supersede them, so the world's history stays auditable.",
+  "type": "object",
+  "required": ["id", "world_day", "real_date", "campaign", "blast_radius", "status", "provenance", "summary"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string", "pattern": "^evt\\.[0-9]{6}$" },
+
+    "world_day": {
+      "type": "integer",
+      "description": "Canonical ordering key. In-fiction time."
+    },
+    "real_date": {
+      "type": "string",
+      "description": "When the humans played. Diverges from world_day constantly and that is expected."
+    },
+
+    "campaign": { "type": "string" },
+    "session": { "type": ["string", "null"] },
+
+    "blast_radius": {
+      "enum": ["local", "regional", "world"],
+      "description": "A property of THIS ACTION, not of whoever performed it. Only 'world' requires authority."
+    },
+
+    "status": {
+      "enum": ["canon", "provisional", "disputed", "absorbed", "superseded"],
+      "description": "provisional = written by a reactive session, canon within its campaign only, awaiting reconciliation. disputed = ladder rung 3; both accounts stand and the truth is unresolved in-fiction. absorbed = ladder rung 2; retconned. superseded = replaced by a later corrective event."
+    },
+
+    "provenance": {
+      "enum": ["player_driven", "model_driven"],
+      "description": "Was a human at the wheel? Feeds entity behavioral weighting."
+    },
+    "driver": { "type": ["string", "null"] },
+
+    "entities": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Entity ids this event touches. This is the index used to build a session briefing."
+    },
+    "region": { "type": ["string", "null"] },
+
+    "summary": { "type": "string", "description": "One line. This is what appears in briefings." },
+    "detail": { "type": "string" },
+
+    "supersedes": { "type": "array", "items": { "type": "string" } },
+    "disputed_with": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Event ids this account contradicts. Both remain readable; neither is deleted."
+    },
+
+    "rumor": {
+      "type": "object",
+      "description": "Knowledge propagation without event propagation — the light cascade channel. A rumor moves what people believe between campaigns without moving what happened.",
+      "properties": {
+        "of_event": { "type": "string" },
+        "accuracy": { "enum": ["true", "distorted", "false"] },
+        "known_in": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+
+    "_example": { "type": "boolean" }
+  }
+}

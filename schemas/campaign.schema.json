@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "campaign.schema.json",
+  "title": "Campaign",
+  "description": "A play thread. Campaigns are not world canon — they are the record of who played what, where they sit on the world clock, and what they have written that is not yet reconciled.",
+  "type": "object",
+  "required": ["id", "name", "host", "session_type", "clock", "authority_state"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string", "pattern": "^camp\\.[a-z0-9-]+$" },
+    "name": { "type": "string" },
+
+    "host": { "type": "string", "description": "The human who runs it and ratifies its writes." },
+    "participants": { "type": "array", "items": { "type": "string" } },
+
+    "session_type": {
+      "enum": ["frontier", "reactive", "local", "historical", "transfer"],
+      "description": "See docs/SESSION_TYPES.md. Determines authority requirement and write ceiling."
+    },
+
+    "clock": {
+      "type": "object",
+      "required": ["world_day"],
+      "properties": {
+        "world_day": { "type": "integer", "description": "Where this campaign sits in world time. NOT the same as how recently it was played." },
+        "region": { "type": ["string", "null"] },
+        "sealed": {
+          "type": "boolean",
+          "default": false,
+          "description": "True when the campaign plays entirely in closed past time. Sealed campaigns never contend for the frontier and may run concurrently with anything."
+        }
+      }
+    },
+
+    "authority_state": {
+      "enum": ["authoritative", "reactive"],
+      "description": "authoritative = currently holds the world lock. reactive = plays and writes provisionally."
+    },
+
+    "roster": {
+      "type": "array",
+      "description": "Entities this campaign drives. Entities not listed here are NPCs from this campaign's point of view — including other players' characters.",
+      "items": {
+        "type": "object",
+        "required": ["entity", "player"],
+        "properties": {
+          "entity": { "type": "string" },
+          "player": { "type": "string" },
+          "present": { "type": "boolean", "default": true }
+        }
+      }
+    },
+
+    "sessions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "real_date"],
+        "properties": {
+          "id": { "type": "string" },
+          "real_date": { "type": "string" },
+          "world_days": { "type": "array", "items": { "type": "integer" } },
+          "present": { "type": "array", "items": { "type": "string" } },
+          "events": { "type": "array", "items": { "type": "string" } },
+          "debrief": { "type": "string" }
+        }
+      }
+    },
+
+    "provisional_path": { "type": ["string", "null"] },
+    "last_reconciled_real": { "type": ["string", "null"] },
+    "_example": { "type": "boolean" }
+  }
+}

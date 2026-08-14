@@ -1,0 +1,117 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "entity.schema.json",
+  "title": "Entity",
+  "description": "Anything in the world that can act or be acted upon. There is no player-character type: a human takes control of an entity for a session by setting agency.driver, and releases it afterward.",
+  "type": "object",
+  "required": ["id", "name", "kind", "significance", "agency", "stakes", "state"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^(person|place|faction|object)\\.[a-z0-9-]+$",
+      "description": "Stable forever. The filename matches this id."
+    },
+    "name": { "type": "string" },
+    "kind": { "enum": ["person", "place", "faction", "object"] },
+
+    "significance": {
+      "enum": ["minor", "notable", "major", "world"],
+      "description": "How load-bearing this entity is. Entities may be promoted through play — six sessions with a human behind the innkeeper means the innkeeper is no longer minor."
+    },
+
+    "agency": {
+      "type": "object",
+      "required": ["level", "autonomous_tier_ceiling"],
+      "additionalProperties": false,
+      "properties": {
+        "level": {
+          "enum": ["driven", "autonomous", "reserved", "dormant"],
+          "description": "driven = a human holds the wheel this session. autonomous = acts on its own between sessions. reserved = low agency; a player intends to return, so it must not spend capital that is theirs to spend. dormant = does not act at all."
+        },
+        "driver": {
+          "type": ["string", "null"],
+          "description": "Human name while level is 'driven'. Never a model."
+        },
+        "autonomous_tier_ceiling": {
+          "enum": ["local", "regional", "world"],
+          "description": "Caps AUTONOMOUS behavior only. A human at the wheel writes up to the session's ceiling, not this one."
+        },
+        "standing_orders": {
+          "type": ["string", "null"],
+          "description": "Declared by the player on release. Diegetic and specific beats abstract: 'Hold the pass; if I am not back by the new moon, fall back to the abbey.'"
+        }
+      }
+    },
+
+    "stakes": {
+      "type": "object",
+      "description": "Hard clauses. These are properties of the entity, not protections for absent players — a load-bearing NPC nobody plays can be protected too. A model must treat false as categorically impossible, not merely unlikely.",
+      "additionalProperties": false,
+      "properties": {
+        "can_die": { "type": "boolean", "default": false },
+        "can_be_permanently_harmed": { "type": "boolean", "default": false },
+        "can_make_binding_commitments": {
+          "type": "boolean",
+          "default": false,
+          "description": "Oaths, marriages, allegiances, debts."
+        },
+        "can_expend_irreplaceable_resources": { "type": "boolean", "default": false },
+        "can_learn_plot_secrets": {
+          "type": "boolean",
+          "default": false,
+          "description": "Learning a secret off-screen robs the returning player of the scene."
+        }
+      }
+    },
+
+    "state": {
+      "type": "object",
+      "description": "Current in-world facts. Overwritten as the world advances; history lives in the event log, not here.",
+      "properties": {
+        "location": { "type": "string" },
+        "condition": { "type": "string" },
+        "holdings": { "type": "array", "items": { "type": "string" } },
+        "relationships": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["entity", "standing"],
+            "properties": {
+              "entity": { "type": "string" },
+              "standing": { "type": "string" },
+              "note": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+
+    "behavior": {
+      "type": "object",
+      "description": "How the entity acts. This is what a model consults when running it autonomously.",
+      "properties": {
+        "traits": { "type": "array", "items": { "type": "string" } },
+        "voice": { "type": "string" },
+        "episodes": {
+          "type": "array",
+          "description": "Behavioral history. WEIGHT player_driven EPISODES FAR MORE HEAVILY when inferring how this entity acts. Model-driven episodes are the model's own prior output; treating them as equal signal makes every entity converge on house voice over time.",
+          "items": {
+            "type": "object",
+            "required": ["event", "provenance", "summary"],
+            "properties": {
+              "event": { "type": "string", "description": "Event id this behavior was observed in." },
+              "provenance": { "enum": ["player_driven", "model_driven"] },
+              "driver": { "type": ["string", "null"] },
+              "summary": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+
+    "first_seen_world_day": { "type": "integer" },
+    "last_touched_real": { "type": "string" },
+    "_example": { "type": "boolean" }
+  }
+}

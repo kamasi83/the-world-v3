@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/entity.schema.json",
+  "_example": true,
+
+  "id": "person.maerin-tolworth",
+  "name": "Maerin Tolworth",
+  "kind": "person",
+  "significance": "minor",
+
+  "agency": {
+    "level": "autonomous",
+    "driver": null,
+    "autonomous_tier_ceiling": "local",
+    "standing_orders": null
+  },
+
+  "stakes": {
+    "can_die": true,
+    "can_be_permanently_harmed": true,
+    "can_make_binding_commitments": true,
+    "can_expend_irreplaceable_resources": true,
+    "can_learn_plot_secrets": true
+  },
+
+  "state": {
+    "location": "Riverford",
+    "condition": "well",
+    "holdings": ["The Ninth Candle (inn, mortgaged)"],
+    "relationships": [
+      { "entity": "person.calder-vane", "standing": "wary creditor", "note": "Holds the paper on the inn." }
+    ]
+  },
+
+  "behavior": {
+    "traits": ["talks to fill silence", "remembers debts", "avoids taking sides in public"],
+    "voice": "Warm on the surface, transactional underneath. Answers questions with questions.",
+    "episodes": []
+  },
+
+  "first_seen_world_day": 1,
+  "last_touched_real": "2026-08-14"
+}
