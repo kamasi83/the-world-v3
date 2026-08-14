@@ -81,6 +81,18 @@ def main() -> int:
             if ep.get("provenance") not in ("player_driven", "model_driven"):
                 err(f"{path.relative_to(ROOT)}: episode missing valid provenance")
 
+        arc = data.get("significance_history", [])
+        for i, step in enumerate(arc):
+            if step.get("event") not in events:
+                err(f"{path.relative_to(ROOT)}: significance_history cites unknown event {step.get('event')!r}")
+            if i and arc[i - 1].get("to") != step.get("from"):
+                err(f"{path.relative_to(ROOT)}: significance_history is not contiguous at step {i}")
+        if arc and arc[-1].get("to") != data.get("significance"):
+            err(
+                f"{path.relative_to(ROOT)}: significance {data.get('significance')!r} does not match "
+                f"end of significance_history ({arc[-1].get('to')!r})"
+            )
+
         agency = data.get("agency", {})
         level, driver = agency.get("level"), agency.get("driver")
         if level == "driven" and not driver:

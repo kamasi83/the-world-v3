@@ -17,7 +17,23 @@
 
     "significance": {
       "enum": ["minor", "notable", "major", "world"],
-      "description": "How load-bearing this entity is. Entities may be promoted through play — six sessions with a human behind the innkeeper means the innkeeper is no longer minor."
+      "description": "How load-bearing this entity is. NOT assigned at creation by protagonist fiat — earned. Entities are promoted through play: six sessions with a human behind the innkeeper means the innkeeper is no longer minor."
+    },
+
+    "significance_history": {
+      "type": "array",
+      "description": "The rise, recorded. Every promotion names the event that caused it, so an entity's arc from ordinary to world-shaping is readable as data rather than remembered.",
+      "items": {
+        "type": "object",
+        "required": ["from", "to", "event"],
+        "properties": {
+          "from": { "enum": ["minor", "notable", "major", "world"] },
+          "to": { "enum": ["minor", "notable", "major", "world"] },
+          "event": { "type": "string", "description": "The extraordinary circumstance." },
+          "world_day": { "type": "integer" },
+          "reason": { "type": "string" }
+        }
+      }
     },
 
     "agency": {

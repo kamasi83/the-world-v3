@@ -60,6 +60,33 @@ Consequences worth keeping:
 - Sessions can happen with whoever shows up, which for a rotating cast is close to the whole
   point.
 
+## Significance is earned, not assigned
+
+The everything-is-an-NPC model turned out to be dramatically correct, not just structurally
+convenient — and this is worth protecting deliberately.
+
+Most RPGs hand you a protagonist by fiat. You are an adventurer, you have a class, the world
+is arranged around you, and the ordinary people are scenery. Here an entity starts as an
+ordinary part of the world — an innkeeper, a lender, a caravan guard — and becomes
+significant because a human took the wheel and circumstances escalated. That is the hero's
+story in its actual shape: an ordinary person, extraordinary circumstances, a changed world.
+
+Mechanically this means:
+
+- `significance` is a **record of what has happened**, not a character-creation choice.
+  Promotions are recorded in `significance_history`, each naming the event that caused it, so
+  an arc is readable as data rather than remembered.
+- The `local` session type is not filler for nights when the main campaign can't run. It is
+  where protagonists come from. Chapter one is the innkeeper's ordinary evening.
+- **Resist locking `stakes` as significance rises.** The instinct will be to protect an
+  entity once it starts to matter — but blanket protection is exactly the protagonist-by-fiat
+  the model just escaped. An ordinary person who *can* die is why the rise means anything.
+  Lock clauses because a player is absent and their capital isn't yours to spend, not because
+  a character has become important.
+- The autonomous simulation earns its keep here too: it keeps a stock of ordinary entities
+  with texture, debts and grudges already accumulated, so there is something real to rise
+  from when someone picks one up.
+
 ## Self-imitation drift
 
 The one thing that will quietly ruin this. An entity's behavioral context accumulates from

@@ -7,6 +7,15 @@
   "name": "Calder Vane",
   "kind": "person",
   "significance": "notable",
+  "significance_history": [
+    {
+      "from": "minor",
+      "to": "notable",
+      "event": "evt.000002",
+      "world_day": 1,
+      "reason": "An ordinary lender refusing an ordinary debt, in front of witnesses who mattered. Nobody planned for this to be the moment."
+    }
+  ],
 
   "agency": {
     "level": "reserved",

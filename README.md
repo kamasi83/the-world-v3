@@ -92,6 +92,24 @@ docs/                   Design reasoning and protocols
 
 ---
 
+## Briefings
+
+```bash
+python3 brief.py <campaign-id> [--out FILE] [--budget N]
+```
+
+Assembles a checkout briefing per `docs/PROTOCOLS.md` §1 — clock position, lock state, the
+roster as it now stands, the world slice, and the must-not-break list — as markdown for
+whatever model is running the session.
+
+It loads a slice, never the world. It withholds events past the campaign's own position on
+the world clock, because no campaign is briefed on its own future. And it **downgrades the
+session type in the output** if the campaign declares `frontier` while someone else holds the
+lock, rather than letting the session discover that halfway through.
+
+Significance is earned here, not assigned: an entity's `significance_history` renders as an
+arc in the briefing, so you can see the innkeeper become someone.
+
 ## Validation
 
 ```bash
