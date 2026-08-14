@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/event.schema.json",
+  "id": "evt.000016",
+  "world_day": 7,
+  "real_date": "2026-08-14",
+  "campaign": null,
+  "session": null,
+  "blast_radius": "local",
+  "status": "canon",
+  "provenance": "model_driven",
+  "driver": null,
+  "entities": [
+    "person.odo-fenn",
+    "person.maerin-tolworth"
+  ],
+  "region": "Riverford",
+  "summary": "Odo came to the inn with six months of copper for his slate.",
+  "detail": "He did not meet Maerin's eye and did not say he was sorry. He left the coins and said the rest would come at harvest. She took the payment without comment. He spent the afternoon working on the hinge of her back door, which has been broken since spring. When he left, he asked if she wanted him to look at anything else. She said no. The hinge still squeaks."
+}

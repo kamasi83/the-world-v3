@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/event.schema.json",
+  "id": "evt.000015",
+  "world_day": 7,
+  "real_date": "2026-08-14",
+  "campaign": null,
+  "session": null,
+  "blast_radius": "local",
+  "status": "canon",
+  "provenance": "model_driven",
+  "driver": null,
+  "entities": [
+    "person.sib",
+    "person.maerin-tolworth"
+  ],
+  "region": "Riverford",
+  "summary": "Sib told Maerin what was in the sealed note from Hesta.",
+  "detail": "Hesta had written asking Calder to call in Maerin's mortgage on the inn if the next audit showed the books turning false. She was testing whether the reeve had any support; she did not expect Aldis to move so fast. Sib did not explain how she knew, and Maerin did not ask. But she went very still, and Sib understood that she had just changed something in the inn, in ways she had not calculated."
+}

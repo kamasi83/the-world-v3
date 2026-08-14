@@ -56,6 +56,12 @@
         "provenance": "model_driven",
         "driver": null,
         "summary": "Posted a crown notice moving the toll count to the reeve from midsummer."
+      },
+      {
+        "event": "evt.000014",
+        "provenance": "model_driven",
+        "driver": null,
+        "summary": "Took bread from Wynn at the ford and continued counting the traffic."
       }
     ]
   },

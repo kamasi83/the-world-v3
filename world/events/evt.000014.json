@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/event.schema.json",
+  "id": "evt.000014",
+  "world_day": 7,
+  "real_date": "2026-08-14",
+  "campaign": null,
+  "session": null,
+  "blast_radius": "local",
+  "status": "canon",
+  "provenance": "model_driven",
+  "driver": null,
+  "entities": [
+    "person.wynn-ashcroft",
+    "person.aldis-marr"
+  ],
+  "region": "Riverford",
+  "summary": "Wynn Ashcroft went to the ford to speak with Aldis about the notice.",
+  "detail": "She brought bread she had baked herself and tried to explain that the toll-book had an error in last month's carry, nothing more. Aldis took the bread without comment, said he was still counting traffic, and she left feeling she had made things worse. The bread is still on his desk."
+}

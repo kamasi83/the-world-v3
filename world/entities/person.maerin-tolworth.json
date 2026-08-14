@@ -65,6 +65,18 @@
         "provenance": "model_driven",
         "driver": null,
         "summary": "Turned a traveller away for the first time in eleven years."
+      },
+      {
+        "event": "evt.000015",
+        "provenance": "model_driven",
+        "driver": null,
+        "summary": "Learned from Sib what Hesta had asked Calder to do if Wynn's guilt was proven."
+      },
+      {
+        "event": "evt.000016",
+        "provenance": "model_driven",
+        "driver": null,
+        "summary": "Took payment from Odo and let him work on the inn door without asking why."
       }
     ]
   },

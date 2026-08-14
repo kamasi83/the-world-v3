@@ -69,6 +69,12 @@
         "provenance": "model_driven",
         "driver": null,
         "summary": "Read the mill's sealed note to Calder Vane before delivering it."
+      },
+      {
+        "event": "evt.000015",
+        "provenance": "model_driven",
+        "driver": null,
+        "summary": "Told Maerin what Hesta had written in the sealed note."
       }
     ]
   },

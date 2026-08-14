@@ -19,10 +19,10 @@
   },
   "state": {
     "location": "Riverford",
-    "condition": "hungover",
+    "condition": "sober",
     "holdings": [
       "Forge and cold-shop",
-      "A year's unpaid slate at the inn"
+      "Six months paid on slate at the inn"
     ],
     "relationships": [
       {
@@ -50,6 +50,12 @@
         "provenance": "model_driven",
         "driver": null,
         "summary": "Accused Wynn of skimming the toll in front of a full taproom, drunk."
+      },
+      {
+        "event": "evt.000016",
+        "provenance": "model_driven",
+        "driver": null,
+        "summary": "Paid six months on his slate at the inn and worked on Maerin's broken hinge."
       }
     ]
   },

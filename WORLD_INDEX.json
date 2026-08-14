@@ -12,7 +12,7 @@
     }
   },
   "clock": {
-    "frontier_world_day": 7,
+    "frontier_world_day": 8,
     "_note": "The leading edge of determined world time. Events at or beyond this day are contested space and require authority."
   },
   "authority": {
@@ -50,7 +50,7 @@
   ],
   "counters": {
     "_note": "Monotonic. Increment on write; never reuse.",
-    "next_event_seq": 14
+    "next_event_seq": 17
   },
   "integrity": {
     "last_reconciliation_real": null,
